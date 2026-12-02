@@ -47,7 +47,7 @@ Statistik, Tönen und Vibration. Läuft offline, und in zwei Prozent der Würfe 
 
 ### Kontakt
 
-Kostenloses Erstgespräch, 30 Minuten, in Karlsruhe oder online: **[calmwerk.de/#kontakt](https://calmwerk.de/#kontakt)**
+Kostenloses Erstgespräch, 30 Minuten, in Karlsruhe oder online: **[calmwerk.de/#contact](https://calmwerk.de/#contact)**
 
 ---
 
