@@ -1,59 +1,54 @@
-# Hi, ich bin Philipp 👋
+<p align="center">
+  <a href="https://calmwerk.de"><img src="assets/banner.png" alt="Philipp Kremer, Gründer von Calmwerk in Karlsruhe. Websites, Shops, Automatisierung und KI, die ruhig laufen." width="100%"></a>
+</p>
 
-```ts
-const philipp = {
-  name: "Philipp Kremer",
-  role: "Software Developer",
-  company: "Simon Hegele",
-  location: "Germany",
-  born: 2001,
-  currentFocus: [
-    "Web Development",
-    "Frontend Architecture",
-    "Modern TypeScript Apps"
-  ],
-  techStack: {
-    frontend: ["Vue.js", "React", "TypeScript", "JavaScript", "Blazor"],
-    mobile: ["Flutter", "Xamarin.Forms"],
-    backend: [".NET", "Java", "SQL", "PostgreSQL"],
-    cloud: ["Azure", "AWS"]
-  },
-  links: {
-    github: "https://github.com/kremer-consulting"
-  }
-}
-```
+Ich bin Philipp, Fachinformatiker für Anwendungsentwicklung mit acht Jahren Erfahrung in der
+Softwareentwicklung, zuletzt für Industrie und Logistik. Dort habe ich gesehen, wie viel Zeit in Abläufen
+steckt, die niemand mag: Anfragen sortieren, Termine abstimmen, Daten von A nach B tragen.
 
-## About me
+Mit **[Calmwerk](https://calmwerk.de)** baue ich das für kleine und mittlere Unternehmen in der Region
+Karlsruhe: Websites und Shops als Fundament, darauf Abläufe, die sich selbst erledigen. Zum Festpreis,
+in drei bis vier Wochen, von der Beratung bis zum Code aus einer Hand.
 
-- 💻 Software Developer bei **Simon Hegele**
-- 🚀 Fokus auf moderne Web- und App-Entwicklung
-- 🛠️ Ich arbeite gern mit **TypeScript, Vue, React, Flutter und .NET**
-- 🌱 Immer interessiert an sauberer Architektur, UX und performanten Anwendungen
+### Woran ich arbeite
 
-## Tech Stack
+| Bereich | Was dazugehört |
+|---|---|
+| **Präsenz** | Websites mit eigenem Design, Shopify-Shops, Domain, E-Mail, barrierefrei nach WCAG |
+| **Prozesse** | Terminbuchung, automatische Antworten auf Anfragen, verbundene Tools, Berichte |
+| **Intelligenz** | KI-Assistenten für Routinearbeit, mit Kosten im Blick und Daten unter eigener Kontrolle |
+| **Calmwerk CMS** | Ein Login für alle Kunden-Websites, jeder Kunde mit eigenem Branding. Payload, Postgres, Docker |
 
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-000000?style=for-the-badge&logo=javascript&logoColor=F7DF1E)
-![Vue.js](https://img.shields.io/badge/Vue-42b883?style=for-the-badge&logo=vue.js&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Flutter](https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white)
-![.NET](https://img.shields.io/badge/.NET-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
-![Java](https://img.shields.io/badge/Java-E76F00?style=for-the-badge&logo=openjdk&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
-![Azure](https://img.shields.io/badge/Azure-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white)
+### Eigene Projekte
 
-## Currently
+**Harbor OS** · Persönliches Dashboard mit einem Team aus KI-Agenten: Aufgaben, Freigaben und Termine
+auf einen Blick. Agenten dürfen lesen, schreiben nur nach Freigabe.<br>
+<sub>Next.js · TypeScript · Postgres · Claude</sub>
 
-```ts
-function getCurrentWorkplace() {
-  return {
-    company: "Simon Hegele",
-    position: "Software Developer"
-  };
-}
-```
+**Finanzplaner** · Lohn, Raten und Budget an einem Ort. Rechnungen und Kontoauszüge werden als PDF
+eingelesen, komplett offline, Anmeldung per Passkey.<br>
+<sub>.NET 10 · Aspire · React · PWA</sub>
 
-## Contact / Links
+**[Kopf oder Zahl](https://github.com/philipp-kremer/coin-app)** · Münzwurf-App zum Installieren, mit
+Statistik, Tönen und Vibration. Läuft offline, und in zwei Prozent der Würfe passiert etwas Unerwartetes.<br>
+<sub>HTML · CSS · JavaScript · PWA</sub>
 
-- GitHub: [@kremer-consulting](https://github.com/kremer-consulting)
+### Werkzeuge
+
+| Bereich | Werkzeuge |
+|---|---|
+| **Sprachen** | TypeScript, C#, SQL |
+| **Web** | Astro, Next.js, Vue, React, Shopify |
+| **Backend** | .NET, Node, Postgres, Payload CMS |
+| **KI** | Claude, Agenten mit Freigabe-Stufen |
+| **Betrieb** | Docker, Caddy, GitHub Actions, Hetzner, Azure |
+
+<sub>Zertifiziert: GitHub Foundations · Claude Certified Architect</sub>
+
+### Kontakt
+
+Kostenloses Erstgespräch, 30 Minuten, in Karlsruhe oder online: **[calmwerk.de/#kontakt](https://calmwerk.de/#kontakt)**
+
+---
+
+<p align="center"><sub>Calmwerk · Philipp Kremer · Karlsruhe</sub></p>
