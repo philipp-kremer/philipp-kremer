@@ -21,7 +21,7 @@ in drei bis vier Wochen, von der Beratung bis zum Code aus einer Hand.
 
 ### Eigene Projekte
 
-**Harbor OS** · Persönliches Dashboard mit einem Team aus KI-Agenten: Aufgaben, Freigaben und Termine
+**[Harbor OS](https://github.com/philipp-kremer/harbor-os)** · Persönliches Dashboard mit einem Team aus KI-Agenten: Aufgaben, Freigaben und Termine
 auf einen Blick. Agenten dürfen lesen, schreiben nur nach Freigabe.<br>
 <sub>Next.js · TypeScript · Postgres · Claude</sub>
 
