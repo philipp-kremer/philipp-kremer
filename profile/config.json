@@ -1,0 +1,93 @@
+{
+  "username": "philipp-kremer",
+  "name": "PHILIPP",
+  "role": "Founder of Calmwerk. Websites, shops, automation and AI that run quietly.",
+  "location": "Karlsruhe, Germany",
+  "photo": {
+    "file": "profile/photo.jpg",
+    "crop": { "x": 0.17, "y": 0.03, "size": 0.5 },
+    "mask": "circle",
+    "backgroundTolerance": 0
+  },
+  "about": [
+    { "message": "build Calmwerk CMS: one login for every client site", "date": "today" },
+    { "message": "learn .NET Aspire while wiring up Finanzplaner", "date": "this week" },
+    { "message": "ship Harbor OS, a dashboard run by AI agents", "date": "last month" },
+    { "message": "init: start Calmwerk in Karlsruhe", "date": "2024" }
+  ],
+  "stack": [
+    { "name": "TypeScript", "icon": "typescript" },
+    { "name": "C#", "icon": "csharp" },
+    { "name": "SQL", "icon": "database" },
+    { "name": "Astro", "icon": "astro" },
+    { "name": "Next.js", "icon": "nextdotjs" },
+    { "name": "Vue", "icon": "vuedotjs" },
+    { "name": "React", "icon": "react" },
+    { "name": "Shopify", "icon": "shopify" },
+    { "name": ".NET", "icon": "dotnet" },
+    { "name": "Node.js", "icon": "nodedotjs" },
+    { "name": "Postgres", "icon": "postgresql" },
+    { "name": "Payload", "icon": "payloadcms" },
+    { "name": "Claude", "icon": "claude" },
+    { "name": "Docker", "icon": "docker" },
+    { "name": "Actions", "icon": "githubactions" },
+    { "name": "Hetzner", "icon": "hetzner" }
+  ],
+  "projects": [
+    {
+      "name": "harbor-os",
+      "link": "https://github.com/philipp-kremer/harbor-os",
+      "description": "Personal dashboard run by a team of AI agents: tasks, approvals and appointments at a glance.",
+      "language": "TypeScript",
+      "tags": ["Next.js", "Postgres", "Claude"]
+    },
+    {
+      "name": "finance-planer",
+      "link": "https://github.com/philipp-kremer/finance-planer",
+      "description": "Salary, instalments and budget in one place. Reads invoices and statements as PDF, fully offline.",
+      "language": "C#",
+      "tags": [".NET 10", "Aspire", "PWA"]
+    },
+    {
+      "name": "coin-app",
+      "link": "https://github.com/philipp-kremer/coin-app",
+      "description": "An installable coin flip app with stats, sounds and haptics. Two percent of flips do something odd.",
+      "language": "JavaScript",
+      "tags": ["PWA", "Offline"]
+    },
+    {
+      "name": "skills",
+      "link": "https://github.com/philipp-kremer/skills",
+      "description": "Reusable agent setup for Claude Code, Codex, Copilot and Grok, installed in any repo with one command.",
+      "language": "JavaScript",
+      "tags": ["AI agents", "Git hooks", "CI"]
+    }
+  ],
+  "links": [
+    { "label": "Instagram", "icon": "instagram", "url": "" },
+    { "label": "GitHub", "icon": "github", "url": "https://github.com/philipp-kremer" },
+    { "label": "LinkedIn", "icon": "linkedin", "url": "" },
+    { "label": "Email", "icon": "email", "url": "" }
+  ],
+  "languages": {
+    "max": 5,
+    "exclude": []
+  },
+  "footer": "Calmwerk · Karlsruhe",
+  "colors": {
+    "light": {
+      "background": "#FBF3EC",
+      "border": "#EAD3CC",
+      "text": "#1E0B0C",
+      "muted": "#7A5E5A",
+      "squares": ["#F1E2DD", "#F7C6BF", "#F08A80", "#E1141A", "#9A0B10"]
+    },
+    "dark": {
+      "background": "#140A0B",
+      "border": "#2E1A1C",
+      "text": "#FBF3EC",
+      "muted": "#A98F8B",
+      "squares": ["#24100F", "#5A0D12", "#9A1218", "#E1141A", "#FF5A5E"]
+    }
+  }
+}

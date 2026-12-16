@@ -1,54 +1,44 @@
+<!-- Drawn by profile/render.mjs from profile/config.json. Edit the config, not this file. -->
+
 <p align="center">
-  <a href="https://calmwerk.de"><img src="assets/banner.png" alt="Philipp Kremer, Gründer von Calmwerk in Karlsruhe. Websites, Shops, Automatisierung und KI, die ruhig laufen." width="100%"></a>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/header-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/header-light.svg"><img src="profile/cards/header-light.svg" width="100%" alt="PHILIPP: Founder of Calmwerk. Websites, shops, automation and AI that run quietly. Based in Karlsruhe, Germany."></picture>
 </p>
 
-Ich bin Philipp, Fachinformatiker für Anwendungsentwicklung mit acht Jahren Erfahrung in der
-Softwareentwicklung, zuletzt für Industrie und Logistik. Dort habe ich gesehen, wie viel Zeit in Abläufen
-steckt, die niemand mag: Anfragen sortieren, Termine abstimmen, Daten von A nach B tragen.
+<p align="center">
+  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/about-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/about-light.svg"><img src="profile/cards/about-light.svg" width="100%" alt="About me, as a git log: build Calmwerk CMS: one login for every client site (today); learn .NET Aspire while wiring up Finanzplaner (this week); ship Harbor OS, a dashboard run by AI agents (last month); init: start Calmwerk in Karlsruhe (2024)."></picture>
+</p>
 
-Mit **[Calmwerk](https://calmwerk.de)** baue ich das für kleine und mittlere Unternehmen in der Region
-Karlsruhe: Websites und Shops als Fundament, darauf Abläufe, die sich selbst erledigen. Zum Festpreis,
-in drei bis vier Wochen, von der Beratung bis zum Code aus einer Hand.
+<p align="center">
+  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stack-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/stack-light.svg"><img src="profile/cards/stack-light.svg" width="100%" alt="My stack: TypeScript, C#, SQL, Astro, Next.js, Vue, React, Shopify, .NET, Node.js, Postgres, Payload, Claude, Docker, Actions, Hetzner."></picture>
+</p>
 
-### Woran ich arbeite
+<p align="center">
+  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stats-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/stats-light.svg"><img src="profile/cards/stats-light.svg" width="49%" alt="GitHub stats: 907 commits, 64 pull requests, 23 issues, 41 stars, 12 repos (sample data)."></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/languages-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/languages-light.svg"><img src="profile/cards/languages-light.svg" width="49%" alt="Languages I write most, by code size (sample data)."></picture>
+</p>
 
-| Bereich | Was dazugehört |
-|---|---|
-| **Präsenz** | Websites mit eigenem Design, Shopify-Shops, Domain, E-Mail, barrierefrei nach WCAG |
-| **Prozesse** | Terminbuchung, automatische Antworten auf Anfragen, verbundene Tools, Berichte |
-| **Intelligenz** | KI-Assistenten für Routinearbeit, mit Kosten im Blick und Daten unter eigener Kontrolle |
-| **Calmwerk CMS** | Ein Login für alle Kunden-Websites, jeder Kunde mit eigenem Branding. Payload, Postgres, Docker |
+<p align="center">
+  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/streak-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/streak-light.svg"><img src="profile/cards/streak-light.svg" width="100%" alt="My contribution graph for the past year, with total contributions, current streak and longest streak (sample data)."></picture>
+</p>
 
-### Eigene Projekte
+<p align="center">
+  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/projects-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/projects-light.svg"><img src="profile/cards/projects-light.svg" width="100%" alt="Projects"></picture>
+</p>
 
-**[Harbor OS](https://github.com/philipp-kremer/harbor-os)** · Persönliches Dashboard mit einem Team aus KI-Agenten: Aufgaben, Freigaben und Termine
-auf einen Blick. Agenten dürfen lesen, schreiben nur nach Freigabe.<br>
-<sub>Next.js · TypeScript · Postgres · Claude</sub>
+<p align="center">
+  <a href="https://github.com/philipp-kremer/harbor-os"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-harbor-os-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/project-harbor-os-light.svg"><img src="profile/cards/project-harbor-os-light.svg" width="49%" alt="harbor-os: Personal dashboard run by a team of AI agents: tasks, approvals and appointments at a glance. Written in TypeScript."></picture></a>
+  <a href="https://github.com/philipp-kremer/finance-planer"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-finance-planer-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/project-finance-planer-light.svg"><img src="profile/cards/project-finance-planer-light.svg" width="49%" alt="finance-planer: Salary, instalments and budget in one place. Reads invoices and statements as PDF, fully offline. Written in C#."></picture></a>
+</p>
 
-**Finanzplaner** · Lohn, Raten und Budget an einem Ort. Rechnungen und Kontoauszüge werden als PDF
-eingelesen, komplett offline, Anmeldung per Passkey.<br>
-<sub>.NET 10 · Aspire · React · PWA</sub>
+<p align="center">
+  <a href="https://github.com/philipp-kremer/coin-app"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-coin-app-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/project-coin-app-light.svg"><img src="profile/cards/project-coin-app-light.svg" width="49%" alt="coin-app: An installable coin flip app with stats, sounds and haptics. Two percent of flips do something odd. Written in JavaScript."></picture></a>
+  <a href="https://github.com/philipp-kremer/skills"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-skills-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/project-skills-light.svg"><img src="profile/cards/project-skills-light.svg" width="49%" alt="skills: Reusable agent setup for Claude Code, Codex, Copilot and Grok, installed in any repo with one command. Written in JavaScript."></picture></a>
+</p>
 
-**[Kopf oder Zahl](https://github.com/philipp-kremer/coin-app)** · Münzwurf-App zum Installieren, mit
-Statistik, Tönen und Vibration. Läuft offline, und in zwei Prozent der Würfe passiert etwas Unerwartetes.<br>
-<sub>HTML · CSS · JavaScript · PWA</sub>
+<p align="center">
+  <a href="https://github.com/philipp-kremer"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-github-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/link-github-light.svg"><img src="profile/cards/link-github-light.svg" width="23%" alt="GitHub"></picture></a>
+</p>
 
-### Werkzeuge
-
-| Bereich | Werkzeuge |
-|---|---|
-| **Sprachen** | TypeScript, C#, SQL |
-| **Web** | Astro, Next.js, Vue, React, Shopify |
-| **Backend** | .NET, Node, Postgres, Payload CMS |
-| **KI** | Claude, Agenten mit Freigabe-Stufen |
-| **Betrieb** | Docker, Caddy, GitHub Actions, Hetzner, Azure |
-
-<sub>Zertifiziert: GitHub Foundations · Claude Certified Architect</sub>
-
-### Kontakt
-
-Kostenloses Erstgespräch, 30 Minuten, in Karlsruhe oder online: **[calmwerk.de/#contact](https://calmwerk.de/#contact)**
-
----
-
-<p align="center"><sub>Calmwerk · Philipp Kremer · Karlsruhe</sub></p>
+<p align="center">
+  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/footer-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/footer-light.svg"><img src="profile/cards/footer-light.svg" width="100%" alt="git push origin main: Everything up-to-date."></picture>
+</p>
